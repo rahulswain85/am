@@ -115,7 +115,7 @@ export default function AppointmentsPage() {
       </div>
 
       <div className="flex flex-col gap-3 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900 sm:flex-row">
-        <form onSubmit={handleSearch} className="flex flex-1 gap-2">
+        <form onSubmit={handleSearch} className="flex w-full flex-col gap-2 sm:flex-1 sm:flex-row">
           <div className="relative flex-1">
             <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
